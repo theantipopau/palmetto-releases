@@ -22,8 +22,8 @@
 
 | Zip | What is inside | Size |
 |---|---|---|
-| **[Palmetto-0.2.19-win64-full.zip](https://github.com/theantipopau/palmetto-releases/releases/download/launcher-v0.2.19/Palmetto-0.2.19-win64-full.zip)** | All-in-one: `Palmetto.exe`, the LARP runtime (build 82), four mods and three starter profiles | 141.9 MB |
-| [Palmetto-0.2.19-win64.zip](https://github.com/theantipopau/palmetto-releases/releases/download/launcher-v0.2.19/Palmetto-0.2.19-win64.zip) | Launcher only, for an existing LARP folder | 4.9 MB |
+| **[Palmetto-0.2.19-win64-full.zip](https://github.com/theantipopau/palmetto-releases/releases/download/launcher-v0.2.19/Palmetto-0.2.19-win64-full.zip)** | All-in-one: `Palmetto.exe`, the LARP runtime (build 82), four mods and three starter profiles | 141.9&nbsp;MB |
+| [Palmetto-0.2.19-win64.zip](https://github.com/theantipopau/palmetto-releases/releases/download/launcher-v0.2.19/Palmetto-0.2.19-win64.zip) | Launcher only, for an existing LARP folder | 4.9&nbsp;MB |
 
 - **All-in-one zip:** unzip it and run `Palmetto.exe`. It finds the `Larp` folder next to it. The first start builds the shader cache (30–60 minutes).
 - **Launcher only:** put `Palmetto.exe` next to your existing `Larp` folder.
