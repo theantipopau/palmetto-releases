@@ -1,6 +1,3 @@
-<!-- Template for the README of theantipopau/palmetto-releases.
-     scripts\publish-public-release.ps1 fills the {{...}} placeholders.
-     Edit the text here when the release contents change (build, mods, profiles). -->
 <p align="center"><img src="https://theantipopau.github.io/palmetto/apps/launcher/assets/palmetto-wordmark.png" width="460" alt="Palmetto"></p>
 
 <p align="center"><strong>Run the city from your desk.</strong><br>A Rust compatibility layer that runs the Xbox build of GTA VI on Windows, over Direct3D 12.</p>
