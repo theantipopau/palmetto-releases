@@ -19,8 +19,8 @@
 
 | Zip | What is inside | Size |
 |---|---|---|
-| **[Palmetto-0.2.19-win64-full.zip](https://github.com/theantipopau/palmetto-releases/releases/download/launcher-v0.2.19/Palmetto-0.2.19-win64-full.zip)** | All-in-one: `Palmetto.exe`, the LARP runtime (build 82), four mods and three starter profiles | 141.9&nbsp;MB |
-| [Palmetto-0.2.19-win64.zip](https://github.com/theantipopau/palmetto-releases/releases/download/launcher-v0.2.19/Palmetto-0.2.19-win64.zip) | Launcher only, for an existing LARP folder | 4.9&nbsp;MB |
+| **[Palmetto-0.2.19-win64-full.zip](https://github.com/theantipopau/palmetto-releases/releases/download/launcher-v0.2.19/Palmetto-0.2.19-win64-full.zip)** | All-in-one: `Palmetto.exe`, the Palmetto runtime (build 82), four mods and three starter profiles | 141.9&nbsp;MB |
+| [Palmetto-0.2.19-win64.zip](https://github.com/theantipopau/palmetto-releases/releases/download/launcher-v0.2.19/Palmetto-0.2.19-win64.zip) | Launcher only, for an existing Larp folder | 4.9&nbsp;MB |
 
 - **All-in-one zip:** unzip it and run `Palmetto.exe`. It finds the `Larp` folder next to it. The first start builds the shader cache (30–60 minutes).
 - **Launcher only:** put `Palmetto.exe` next to your existing `Larp` folder.
@@ -38,12 +38,12 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="https://theantipopau.github.io/palmetto/docs/launcher-home.png" alt="Palmetto Home screen: STORY MODE heading, PLAY, status cards, four mods and the last run"><br><sub><b>Home</b> · title card, four mods and the last run</sub></td>
+    <td width="50%"><img src="https://theantipopau.github.io/palmetto/docs/launcher-home.png" alt="Palmetto Home screen: STORY MODE heading, PLAY, status cards, the mods card and the last run"><br><sub><b>Home</b> · title card, four mods and the last run</sub></td>
     <td width="50%"><img src="https://theantipopau.github.io/palmetto/docs/launcher.png" alt="Palmetto Simple view: THE GAME, THE LOOK and YOUR PROFILE cards"><br><sub><b>Simple</b> · one screen of the stock-standard run</sub></td>
   </tr>
   <tr>
     <td><img src="https://theantipopau.github.io/palmetto/docs/launcher-play.png" alt="Palmetto Play tab: dump folder, console, profile picker and new game"><br><sub><b>Play</b> · dump folder, console, profile and new game</sub></td>
-    <td><img src="https://theantipopau.github.io/palmetto/docs/launcher-graphics.png" alt="Palmetto Graphics tab: resolution, display mode and the LARP graphics block"><br><sub><b>Graphics</b> · upscaler, frame generation, frame cap, sharpening</sub></td>
+    <td><img src="https://theantipopau.github.io/palmetto/docs/launcher-graphics.png" alt="Palmetto Graphics tab: resolution, display mode and the Palmetto graphics block"><br><sub><b>Graphics</b> · upscaler, frame generation, frame cap, sharpening</sub></td>
   </tr>
   <tr>
     <td><img src="https://theantipopau.github.io/palmetto/docs/launcher-saves.png" alt="Palmetto Saves tab: save folder, back up saves and restore latest backup"><br><sub><b>Saves</b> · back up saves and restore the latest backup</sub></td>
@@ -68,7 +68,7 @@
 ## Licence and source
 
 - Palmetto is GPL-3.0-or-later, as VIctory. The launcher's own source is in a private repository; [contact the owner on GitHub](https://github.com/theantipopau) if you need the source.
-- The bundled runtime is the official [larpcity/larp](https://github.com/larpcity/larp) v1.4-amd-rc.1 package (public source) with a local build 82. `BUILD.txt` in the full zip records the build, and `Larp/source-patches/0001-local-v1.4.patch` holds the local patch.
+- The bundled Palmetto runtime is the official [larpcity/larp](https://github.com/larpcity/larp) v1.4-amd-rc.1 package (public source) with a local build 82. `BUILD.txt` in the full zip records the build, and `Larp/source-patches/0001-local-v1.4.patch` holds the local patch.
 - The four mods are GPL-3.0-or-later; their notices are in `Larp/mods/licenses/`.
 
 Palmetto is an unofficial fan project. It is not affiliated with or endorsed by Rockstar Games, Take-Two Interactive, the upstream projects' authors or the game's developer or publisher.
